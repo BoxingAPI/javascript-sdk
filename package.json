@@ -1,0 +1,53 @@
+{
+  "name": "boxingapi",
+  "version": "1.0.0",
+  "description": "JavaScript and TypeScript client for the Boxing API: boxing results, fighter records, world rankings, title fights, fight cards and judges' scorecards.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "boxing",
+    "boxing api",
+    "boxing data",
+    "boxing results",
+    "boxing rankings",
+    "fighter records",
+    "fight cards",
+    "judges scorecards",
+    "olympic boxing",
+    "sports api",
+    "sports data",
+    "api client",
+    "sdk",
+    "typescript"
+  ],
+  "homepage": "https://boxingapi.net",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BoxingAPI/javascript-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BoxingAPI/javascript-sdk/issues"
+  },
+  "author": "Boxing API (https://boxingapi.net)",
+  "license": "MIT",
+  "sideEffects": false
+}
